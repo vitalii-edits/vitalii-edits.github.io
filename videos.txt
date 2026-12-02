@@ -6,6 +6,7 @@ SHORT FORM
 # пример: https://youtube.com/shorts/XXXXXXXXXXX
 https://youtu.be/eeUV-dlKP5g 16:9
 https://youtube.com/shorts/EygHRW8ku44?feature=share
+https://youtube.com/shorts/cZ71qd-2Jd0?feature=share
 https://youtube.com/shorts/zWarxPtqArU?feature=share
 https://youtu.be/63GV7_R9GLo 16:9
 https://youtube.com/shorts/FH7NJdbOLTM?feature=share
